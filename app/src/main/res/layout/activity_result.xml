@@ -14,15 +14,7 @@
 
 
 
-    <ImageView
-        android:id="@+id/myImageView"
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:src="@drawable/img"
-        android:contentDescription="Description of the image"
-        android:scaleType="fitCenter"
-        android:adjustViewBounds="true"
-        />
+
 
     <Button
         android:layout_width="86dp"
