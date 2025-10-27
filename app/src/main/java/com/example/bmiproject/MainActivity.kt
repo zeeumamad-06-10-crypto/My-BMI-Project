@@ -76,9 +76,13 @@ class MainActivity : AppCompatActivity() {
 
         // Clear saved data and BMI result
         binding.removedata.setOnClickListener {
+
             loadClearData()
             Toast.makeText(this, "Data cleared", Toast.LENGTH_SHORT).show()
         }
+
+
+
     }
 
     private fun calculateBMI(heightCm: Double, weightKg: Double): Double {

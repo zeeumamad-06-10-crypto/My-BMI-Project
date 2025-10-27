@@ -19,8 +19,7 @@ class ResultActivity : AppCompatActivity() {
         val bmi = intent.getDoubleExtra("bmi_value", 0.0)
 
         // ✅ Find your views
-        val bmiText = findViewById<TextView>(R.id.BmiBtn)    // text display
-        //val button  = findViewById<TextView>(R.id.BmiBtn) // text display
+        val bmiText = findViewById<TextView>(R.id.BmiBtn) // text display
         val button = findViewById<Button>(R.id.BmiBtn)      // button whose margin changes
 
         // ✅ Show BMI value
